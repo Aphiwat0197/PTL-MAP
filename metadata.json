@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ วิทยาลัยเทคนิคพัทลุง",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ (Interactive 3D School Map) ของวิทยาลัยเทคนิคพัทลุง สไตล์ Low-Poly สีสันสดใส พร้อมระบบหมุนกล้อง 360 องศา ป้ายชื่ออาคารภาษาไทย และโหมดกลางวัน-กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
